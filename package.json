@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "description": "Product CRUD API built with Express.js and in-memory storage",
+  "keywords": [],
+  "license": "ISC",
+  "main": "app.js",
+  "name": "product-crud-api",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node --test"
+  },
+  "version": "1.0.0"
+}
